@@ -1,0 +1,737 @@
+/* =========================================================
+   🔹 RESET GERAL
+========================================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+}
+
+/* =========================================================
+   🔹 HOME / HERO SECTION
+========================================================= */
+.homecontainer {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.videocontainer {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.videocontainer video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: kenburns 25s ease-in-out infinite;
+    filter: brightness(80%);
+}
+
+.videocontainer .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(3px);
+    z-index: 1;
+}
+
+.textcontainer {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    width: 85%;
+    max-width: 1200px;
+    color: #f5f5f5;
+    text-align: center;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    animation: slideFadeScale 1.5s ease-in-out;
+}
+
+.title h1 {
+    font-size: 64px;
+    margin-bottom: 15px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.title h1 span {
+    color: #1e89c7;
+    font-weight: 900;
+}
+
+.subtitle h3 {
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 30px;
+    font-family: 'Open Sans', sans-serif;
+    opacity: 0.9;
+}
+
+/* =========================================================
+   🔹 BOTÕES
+========================================================= */
+.btn {
+    display: inline-block !important;
+    padding: 14px 32px !important;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    color: #fff !important;
+    background: linear-gradient(135deg, #1e89c7, #3fb0f1);
+    border-radius: 50px !important;
+    text-decoration: none !important;
+    box-shadow: 0 6px 20px rgba(30, 137, 199, 0.4);
+    transition: all 0.3s ease !important;
+}
+
+.btn:hover {
+    transform: scale(1.1) translateY(-3px);
+    box-shadow: 0 10px 25px rgba(30, 137, 199, 0.6);
+}
+
+/* =========================================================
+   🔹 ANIMAÇÕES
+========================================================= */
+@keyframes kenburns {
+    0% {
+        transform: scale(1) translate(0, 0);
+    }
+
+    50% {
+        transform: scale(1.08) translate(15px, 15px);
+    }
+
+    100% {
+        transform: scale(1) translate(0, 0);
+    }
+}
+
+@keyframes slideFadeScale {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, 50px) scale(0.9);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+
+/* =========================================================
+   🔹 HISTÓRIA
+========================================================= */
+.historia h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    color: #000;
+}
+
+.historia h1 span {
+    color: #1e89c7;
+    font-weight: 900;
+}
+
+.historia p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #353535;
+    margin-top: 15px;
+    text-align: justify;
+    font-family: 'Open Sans', sans-serif;
+}
+
+/* =========================================================
+   🔹 SEÇÃO DE VALORES / CARDS
+========================================================= */
+.cards-section {
+    background-color: #f5f7fa;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.cards-section h2 {
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: #1e89c7;
+    font-weight: 700;
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.sobre {
+    background: #fff;
+    border-radius: 15px;
+    padding: 30px 20px;
+    width: 260px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.sobre:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(30, 137, 199, 0.2);
+}
+
+.sobre .icon {
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: #1e89c7;
+}
+
+.sobre h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    font-weight: 700;
+    color: #333;
+}
+
+.sobre p {
+    font-size: 16px;
+    color: #555;
+    text-align: left;
+}
+
+/* =========================================================
+   🔹 PROCESSO DE INTEGRAÇÃO
+========================================================= */
+.integracao-section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.integracao-section h2 {
+    font-size: 36px;
+    color: #1e89c7;
+    font-weight: 700;
+}
+
+.integracao-section p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.6;
+    margin: 20px auto 40px;
+    max-width: 800px;
+}
+
+.integracao-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.integracao-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(30, 137, 199, 0.2);
+}
+
+.integracao-card .icon {
+    font-size: 50px;
+    color: #1e89c7;
+}
+
+.integracao-card .card-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e89c7;
+}
+
+.integracao-card .card-text {
+    font-size: 16px;
+    color: #555;
+}
+
+/* =========================================================
+   🔹 SIDEBAR
+========================================================= */
+.sidebar {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #1e89c7;
+    overflow-x: hidden;
+    transition: width 0.3s ease;
+    padding-top: 60px;
+    z-index: 1050;
+}
+
+.sidebar.open {
+    width: 240px;
+}
+
+.sidebar nav a {
+    padding: 15px 25px;
+    display: block;
+    font-size: 18px;
+    text-decoration: none;
+    color: #ffffff;
+    transition: 0.3s;
+}
+
+.sidebar nav a:hover {
+    background-color: #ffffff;
+    color: #1e89c7;
+    border-radius: 8px;
+}
+
+.open-btn,
+.close-btn {
+    font-size: 22px;
+    cursor: pointer;
+    background: #1e89c7;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+    position: fixed;
+    top: 20px;
+    left: 15px;
+    z-index: 1100;
+    transition: 0.3s;
+}
+
+.open-btn:hover,
+.close-btn:hover {
+    transform: scale(1.05);
+}
+
+.close-btn {
+    display: none;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    left: auto;
+}
+
+.sidebar.open .close-btn {
+    display: block;
+}
+
+/* =========================================================
+   🔹 FAQ SECTION
+========================================================= */
+.faq-section {
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+.faq-section h2 {
+    color: #1e89c7;
+    font-weight: 700;
+}
+
+.faq-toggle {
+    background-color: #fff;
+    color: #1e89c7;
+    font-weight: 600;
+    font-size: 1.1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 1rem 1.2rem;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(30, 137, 199, 0.1);
+    transition: 0.3s ease;
+}
+
+.faq-toggle:hover {
+    background-color: #e7f3fa;
+    transform: translateY(-2px);
+}
+
+.faq-toggle[aria-expanded="true"] {
+    background-color: #1e89c7;
+    color: #fff;
+    box-shadow: 0 6px 15px rgba(30, 137, 199, 0.25);
+}
+
+.faq-toggle[aria-expanded="true"] i {
+    transform: rotate(45deg);
+    color: #fff;
+}
+
+.faq-section .card-body {
+    background: #fff;
+    border-left: 4px solid #1e89c7;
+    border-radius: 0px 10px 10px 0px;
+    padding: 1.2rem 1.5rem;
+    color: #444;
+    line-height: 1.6;
+    animation: fadeSlide 0.4s ease;
+    margin-top: 10px;
+}
+
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================================
+   🔹 LINHA DO TEMPO
+========================================================= */
+.timeline-section {
+    background: #f8f9fa;
+}
+
+.timeline {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.timeline::after {
+    content: "";
+    position: absolute;
+    width: 4px;
+    background-color: #1e89c7;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -2px;
+}
+
+.timeline-item {
+    position: relative;
+    width: 50%;
+    padding: 20px 40px;
+}
+
+.timeline-item::after {
+    content: "";
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    right: -13px;
+    background-color: #1e89c7;
+    border: 4px solid white;
+    top: 25px;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.timeline-item.left {
+    left: 0;
+}
+
+.timeline-item.right {
+    left: 50%;
+}
+
+.timeline-item.right::after {
+    left: -13px;
+}
+
+.timeline-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.timeline-content h3 {
+    color: #1e89c7;
+    font-weight: 700;
+}
+
+/* =========================================================
+   🔹 FOOTER
+========================================================= */
+.footer {
+    background: #1e89c7;
+    color: white;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.footer-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.footer-contact i {
+    margin-right: 8px;
+    color: #fff;
+}
+
+/* =========================================================
+   🔹 AVATAR / LOGIN
+========================================================= */
+.div-avatar {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    width: 50px;
+    height: 50px;
+    background-color: #1e89c7;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1200;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.div-avatar:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.avatar-btn {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.fa-user {
+    font-size: 20px;
+    color: #fff;
+}
+
+/* =========================================================
+   🔹 RESPONSIVIDADE
+========================================================= */
+
+/* ===== Desktop grande e médio ===== */
+@media (max-width: 1024px) {
+    .title h1 {
+        font-size: 50px;
+    }
+
+    .subtitle h3 {
+        font-size: 20px;
+    }
+
+    .btn {
+        padding: 12px 28px;
+        font-size: 16px;
+    }
+}
+
+/* ===== Tablets ===== */
+@media (max-width: 768px) {
+    .title h1 {
+        font-size: 36px;
+    }
+
+    .subtitle h3 {
+        font-size: 18px;
+    }
+
+    .btn {
+        padding: 10px 24px;
+        font-size: 15px;
+    }
+
+    .cards-section h2,
+    .integracao-section h2 {
+        font-size: 28px;
+    }
+
+    .integracao-section p {
+        font-size: 16px;
+    }
+
+    .integracao-card .card-title {
+        font-size: 18px;
+    }
+
+    .integracao-card .card-text {
+        font-size: 14px;
+    }
+
+    .timeline::after {
+        left: 20px;
+    }
+
+    .timeline-item {
+        width: 100%;
+        padding-left: 60px;
+        padding-right: 20px;
+    }
+
+    .timeline-item::after {
+        left: 15px;
+    }
+
+    .timeline-item.right {
+        left: 0;
+    }
+}
+
+/* ===== Smartphones pequenos ===== */
+@media (max-width: 480px) {
+    .title h1 {
+        font-size: 28px;
+    }
+
+    .subtitle h3 {
+        font-size: 16px;
+    }
+
+    .btn {
+        padding: 8px 20px;
+        font-size: 14px;
+    }
+
+    .cards-section h2 {
+        font-size: 24px;
+    }
+
+    .integracao-card .card-title {
+        font-size: 16px;
+    }
+
+    .integracao-card .card-text {
+        font-size: 13px;
+    }
+}
+
+/* ===== Smartphones médios ===== */
+@media (max-width: 375px) {
+    .title h1 {
+        font-size: 22px;
+    }
+
+    .subtitle h3 {
+        font-size: 13px;
+    }
+
+    .btn {
+        padding: 6px 14px;
+        font-size: 11px;
+    }
+
+    .cards-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .sobre {
+        padding: 18px;
+        width: 90%;
+    }
+
+    .integracao-section h2 {
+        font-size: 20px;
+    }
+
+    .integracao-section p {
+        font-size: 13px;
+    }
+
+    .integracao-card .card-title {
+        font-size: 15px;
+    }
+
+    .integracao-card .card-text {
+        font-size: 12px;
+    }
+
+    .timeline-item {
+        padding-left: 45px;
+    }
+
+    .timeline-item::after {
+        left: 8px;
+    }
+
+    .textcontainer {
+        width: 90%;
+    }
+
+    .div-avatar {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* ===== Smartphones muito pequenos ===== */
+@media (max-width: 320px) {
+    .title h1 {
+        font-size: 20px;
+    }
+
+    .subtitle h3 {
+        font-size: 12px;
+    }
+
+    .btn {
+        padding: 5px 12px;
+        font-size: 10px;
+    }
+
+    .sobre {
+        padding: 15px;
+    }
+
+    .integracao-section h2 {
+        font-size: 18px;
+    }
+
+    .integracao-section p {
+        font-size: 12px;
+    }
+
+    .integracao-card .card-title {
+        font-size: 14px;
+    }
+
+    .integracao-card .card-text {
+        font-size: 11px;
+    }
+
+    .timeline-item {
+        padding-left: 40px;
+    }
+
+    .timeline-item::after {
+        left: 6px;
+    }
+
+    .textcontainer {
+        width: 95%;
+    }
+
+    .div-avatar {
+        width: 35px;
+        height: 35px;
+    }
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Módulo 3: Segurança e Boas Práticas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body class="bodymodulos">
+
+    <section class="module-section bg-light" id="modulo3">
+        <div class="container">
+            <h2 class="module-title">Segurança e Boas Práticas</h2>
+
+            <div class="cardmodulos p-4 mb-4 shadow-sm">
+                <h4><i class="bi bi-shield-check me-2"></i>Compromisso com a Segurança</h4>
+                <p class="audio-text">A Paranoá tem a segurança como valor central. Não tratamos segurança como regra,
+                    mas como cultura. Cada colaborador é responsável por zelar por sua integridade e pela dos colegas.
+                </p>
+                <p class="audio-text">As normas incluem o uso obrigatório de EPIs, comunicação de riscos, inspeções
+                    preventivas e participação em treinamentos periódicos. A segurança é reforçada por campanhas
+                    educativas e acompanhamento diário pelos líderes.</p>
+                <p class="audio-text">Boas práticas incluem respeito mútuo, limpeza do ambiente, atenção a detalhes e
+                    busca constante por melhoria. Trabalhar com segurança é sinônimo de profissionalismo e respeito à
+                    vida.</p>
+                <button class="btn btn-module mt-2" onclick="lerTexto('.audio-text')"><i class="bi bi-volume-up"></i>
+                    Ouvir Conteúdo</button>
+            </div>
+
+            <div class="cardmodulos p-4 shadow-sm">
+                <h4 class="mb-4">Questionário - Segurança e Boas Práticas</h4>
+                <form id="quiz3">
+                    <div class="mb-3">
+                        <label class="form-label">1. O que significa segurança como cultura?</label>
+                        <select class="form-select" name="q1">
+                            <option value="">Selecione</option>
+                            <option value="a">Apenas seguir ordens</option>
+                            <option value="b">Agir com consciência e responsabilidade contínua</option>
+                            <option value="c">Depender do gestor</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">2. Quais atitudes fortalecem a segurança?</label>
+                        <select class="form-select" name="q2">
+                            <option value="">Selecione</option>
+                            <option value="a">Ignorar falhas pequenas</option>
+                            <option value="b">Usar EPIs e comunicar riscos</option>
+                            <option value="c">Evitar treinamento</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">3. Qual a importância das inspeções preventivas?</label>
+                        <select class="form-select" name="q3">
+                            <option value="">Selecione</option>
+                            <option value="a">Detectar e corrigir riscos antes que ocorram acidentes</option>
+                            <option value="b">Registrar problemas sem ação</option>
+                            <option value="c">Reduzir relatórios</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">4. Qual é uma boa prática no ambiente de trabalho?</label>
+                        <select class="form-select" name="q4">
+                            <option value="">Selecione</option>
+                            <option value="a">Manter o ambiente limpo e organizado</option>
+                            <option value="b">Deixar ferramentas espalhadas</option>
+                            <option value="c">Ignorar resíduos</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">5. Quem é responsável pela segurança?</label>
+                        <select class="form-select" name="q5">
+                            <option value="">Selecione</option>
+                            <option value="a">Apenas o técnico de segurança</option>
+                            <option value="b">Todos os colaboradores</option>
+                            <option value="c">Somente o gestor imediato</option>
+                        </select>
+                    </div>
+                    <button type="button" class="btn btn-module" onclick="verificarQuiz(3)">Enviar Respostas</button>
+                    <p id="resultado3" class="quiz-result"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Marca o módulo como concluído
+        localStorage.setItem("modulo3_concluido", "true");
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

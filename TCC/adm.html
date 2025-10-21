@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área Administrativa - Treinamento Inclusivo</title>
+    <link rel="stylesheet" href="style4.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- ===== Botão Sidebar ===== -->
+    <button id="openBtn" class="open-btn" aria-label="Abrir menu lateral" data-aos="fade-right">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <!-- ===== Sidebar ===== -->
+    <aside id="mySidebar" class="sidebar" aria-hidden="true">
+        <button id="closeBtn" class="close-btn" aria-label="Fechar menu">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+        <nav class="mt-4">
+            <a href="#homecontainer"><i class="fa-solid fa-house-chimney"></i> Início</a>
+            <a href="cadastro.html"><i class="fa-solid fa-user-plus"></i> Cadastrar</a>
+            <a href="#resultados"><i class="fa-solid fa-chart-simple"></i> Resultados</a>
+            <a href="#certificados"><i class="fa-solid fa-award"></i> Certificados</a>
+        </nav>
+    </aside>
+
+    <!-- ===== Conteúdo Principal ===== -->
+    <main id="homecontainer" class="main-content">
+        <section class="welcome-section">
+            <h1>Bem-vindo, Administrador!</h1>
+            <p>Gerencie o conteúdo do treinamento inclusivo e acompanhe o progresso dos colaboradores.</p>
+        </section>
+
+        <section id="sobre" class="info-section">
+            <h2>Sobre a Plataforma</h2>
+            <p>
+                Esta plataforma foi desenvolvida para facilitar o treinamento inclusivo dentro da empresa.
+                Aqui, você pode adicionar, editar e remover conteúdos dos módulos, além de monitorar o progresso
+                dos colaboradores.
+            </p>
+        </section>
+
+        <section id="integracao" class="info-section">
+            <h2>Integração com Outros Sistemas</h2>
+            <p>
+                O sistema está integrado ao RH, permitindo sincronização automática dos dados dos colaboradores.
+                Isso garante que todos tenham acesso ao treinamento necessário conforme suas funções.
+            </p>
+        </section>
+
+        <!-- ===== Tabela de Resultados ===== -->
+        <section id="resultados" class="info-section">
+            <h2><i class="fa-solid fa-chart-simple"></i> Resultados dos Colaboradores</h2>
+            <table id="tabelaResultados" class="tabela-resultados">
+                <thead>
+                    <tr>
+                        <th>Colaborador</th>
+                        <th>CPF</th>
+                        <th>Módulo</th>
+                        <th>Pontuação (%)</th>
+                        <th>Data</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- preenchido via JS -->
+                </tbody>
+            </table>
+        </section>
+
+        <!-- ===== Área de Certificados ===== -->
+        <section id="certificados" class="info-section">
+            <h2><i class="fa-solid fa-award"></i> Gerar Certificados</h2>
+            <p>Selecione um colaborador que concluiu todos os módulos para gerar o certificado:</p>
+
+            <div class="certificado-container">
+                <select id="colaboradorSelect" class="select-colaborador">
+                    <option value="">-- Selecione --</option>
+                </select>
+
+                <button id="btnGerarCert" class="btn-submit">
+                    <i class="fa-solid fa-file-pdf"></i> Gerar Certificado
+                </button>
+            </div>
+        </section>
+    </main>
+
+    
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    
+</body>
+
+</html>

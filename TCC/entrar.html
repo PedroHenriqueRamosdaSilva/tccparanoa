@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treinamento Inclusivo</title>
+    <link rel="stylesheet" href="style3.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="bodylogecad">
+    <div id="login-container" class="form-container">
+        <img src="imagens/avatar.png" alt="User Icon" class="user-icon" />
+        <h1>Login</h1>
+        <input type="text" placeholder="CPF" id="cpflogin" />
+        <input type="password" placeholder="Senha" id="senhalogin" />
+        <button type="submit" onclick="login()" class="btn-submit">Login</button>
+    </div>
+    <script src="script.js"></script>
+    <script>
+        function login() {
+            const cpf = document.getElementById("cpflogin").value.trim();
+            const senha = document.getElementById("senhalogin").value.trim();
+
+            // Admins fixos
+            const admins = [
+                { cpf: "12345678910", senha: "adm123", cargo: "ADM" }
+            ];
+
+            // Verifica admin
+            const admin = admins.find(a => a.cpf === cpf && a.senha === senha);
+            if (admin) {
+                localStorage.setItem("usuarioLogado", "true");
+                localStorage.setItem("nome_usuario", "Administrador");
+                localStorage.setItem("cpf_usuario", admin.cpf);
+                localStorage.setItem("cargo_usuario", "ADM");
+                window.location.href = "adm.html";
+                return;
+            }
+
+            // Verifica colaboradores cadastrados
+            const colaboradores = JSON.parse(localStorage.getItem("colaboradores")) || [];
+            const colaborador = colaboradores.find(c => c.cpf === cpf && c.senha === senha);
+
+            if (!colaborador) {
+                alert("CPF ou senha incorretos!");
+                return;
+            }
+
+            // ✅ Marca como logado
+            localStorage.setItem("usuarioLogado", "true");
+            localStorage.setItem("nome_usuario", colaborador.nome);
+            localStorage.setItem("cpf_usuario", colaborador.cpf);
+            localStorage.setItem("cargo_usuario", "colaborador");
+
+            // Redireciona
+            window.location.href = "home.html";
+        }
+    </script>
+
+</body>
+
+</html>

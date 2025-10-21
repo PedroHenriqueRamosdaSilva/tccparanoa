@@ -1,0 +1,143 @@
+/* RESET E BASE */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body,
+html {
+    height: 100%;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+.bodylogecad {
+    height: 100vh;
+    background: linear-gradient(135deg, #1e89c7, #435f6f);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* CONTAINERS */
+.form-container {
+    width: 400px;
+    max-width: 90%;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 20px;
+    padding: 40px 30px;
+    text-align: center;
+    color: #fff;
+    position: absolute;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(15px);
+    transition: 0.5s ease;
+}
+
+/* IMAGEM DO USUÁRIO */
+.user-icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+
+/* TÍTULOS */
+h1 {
+    font-size: 26px;
+    margin-bottom: 25px;
+    font-weight: 600;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* INPUTS E SELECT */
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    font-weight: 500;
+    transition: 0.3s ease;
+    background-color: #435f6f;
+    
+}
+
+input{
+    color: #ffffff;
+}
+
+select{
+    color: black;
+}
+
+input:focus,
+select:focus {
+    box-shadow: 0 0 10px #1e89c7;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* LINKS */
+.toggle-form {
+    display: block;
+    margin: 15px 0;
+    color: #fff;
+    text-decoration: underline;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-form:hover {
+    color: #1e89c7;
+}
+
+/* BOTÕES */
+.btn-submit {
+    width: 80%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 25px;
+    background: #1e89c7;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(30, 137, 199, 0.4);
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 500px) {
+    .form-container {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    input,
+    select {
+        font-size: 15px;
+    }
+
+    .btn-submit {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    .toggle-form {
+        font-size: 13px;
+    }
+}
